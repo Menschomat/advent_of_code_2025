@@ -20,7 +20,7 @@ public class InputProvider {
         return output;
     }
 
-    public static List<String> getInputLines( int aDay, InputFileSize aSize) {
+    public static List<String> getInputLines(int aDay, InputFileSize aSize) {
         return getInputLines(String.format("etc/input/day%d/%s", aDay, aSize.filename));
     }
 
@@ -33,8 +33,8 @@ public class InputProvider {
         return "";
     }
 
-    public static String getInputString(int aYear, int aDay, InputFileSize aSize) {
-        return getInputString(String.format("etc/input/y%d/day%d/%s", aYear, aDay, aSize.filename));
+    public static String getInputString(int aDay, InputFileSize aSize) {
+        return getInputString(String.format("etc/input/day%d/%s", aDay, aSize.filename));
     }
 
 
